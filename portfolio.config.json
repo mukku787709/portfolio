@@ -1,0 +1,166 @@
+{
+  "identity": {
+    "name": "Shivam Chauhan",
+    "barTitle": "SHIVAM CHAUHAN",
+    "terminalUser": "shivam",
+    "domain": "mukku787709.github.io",
+    "tagline": "AI agents, machine learning, data science.",
+    "github": "mukku787709",
+    "storagePrefix": "shivam-portfolio"
+  },
+  "about": {
+    "bio": "Data scientist and AI/ML engineer, and founder of an AI agents startup. I build intelligent automation for clients with LangChain, LangGraph and RAG, plus computer vision and predictive models, deployed on AWS. BCA graduate, 2026.",
+    "extra": "Faridabad, Haryana · AI Agency Founder"
+  },
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:shivam157@amityonline.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/mukku787709"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/shivam-chauhan-9523b4266"
+    }
+  ],
+  "work": [
+    {
+      "when": "Ongoing",
+      "title": "Founder & Lead Developer",
+      "org": "AI Agents Startup",
+      "where": "Faridabad · Remote clients",
+      "desc": "Building custom AI agents with LangChain, LangGraph and LLMs for clients across industries: customer support automation, data processing, document analysis and business process automation. Deployed agents to production for multiple clients."
+    },
+    {
+      "when": "2026",
+      "title": "BCA, Data Science & AI focus",
+      "org": "Bachelor of Computer Applications",
+      "where": "Graduating 2026",
+      "desc": "Statistics, Data Structures, DBMS, Machine Learning, Deep Learning, Computer Vision, Cloud Computing and Generative AI & LLM Applications."
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Agents Startup",
+      "tag": "Agents · LangGraph",
+      "desc": "Custom AI agents for enterprise clients that automate real business workflows.",
+      "long": "Founder and lead developer of a growing agents studio. I design autonomous agents with LangChain, LangGraph and modern LLMs for customer support, data processing, document analysis and business process automation, covering agent design, prompt optimization, fine-tuning and production deployment.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "LangChain",
+        "LangGraph",
+        "LLMs",
+        "Python",
+        "FastAPI"
+      ],
+      "url": "https://github.com/mukku787709"
+    },
+    {
+      "name": "AI Document Assistant",
+      "tag": "GenAI · RAG",
+      "desc": "A chatbot that answers questions over your documents using RAG.",
+      "long": "An intelligent document Q&A chatbot built with LangChain, retrieval-augmented generation, FAISS and LLMs.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "LangChain",
+        "RAG",
+        "FAISS",
+        "Python"
+      ],
+      "url": "https://github.com/mukku787709"
+    },
+    {
+      "name": "Brain Tumor Detection",
+      "tag": "Computer Vision · TensorFlow",
+      "desc": "MRI image classifier with 95%+ accuracy.",
+      "long": "An image classification model built with TensorFlow that detects brain tumors in MRI scans, reaching 95%+ accuracy.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "TensorFlow",
+        "CNN",
+        "Python",
+        "OpenCV"
+      ],
+      "url": "https://github.com/mukku787709"
+    },
+    {
+      "name": "AI Emotion Detection",
+      "tag": "Computer Vision · OpenCV",
+      "desc": "Real-time facial emotion recognition from a live camera feed.",
+      "long": "A real-time facial emotion recognition system built with OpenCV and a convolutional neural network.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "OpenCV",
+        "CNN",
+        "Python",
+        "TensorFlow"
+      ],
+      "url": "https://github.com/mukku787709"
+    },
+    {
+      "name": "AWS ML Deployment",
+      "tag": "Cloud · AWS",
+      "desc": "Machine learning models deployed for production use on AWS.",
+      "long": "Deployed ML models to production using EC2, S3 and SageMaker.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "AWS",
+        "SageMaker",
+        "EC2",
+        "S3"
+      ],
+      "url": "https://github.com/mukku787709"
+    },
+    {
+      "name": "LlamaIndex Automation",
+      "tag": "GenAI · Retrieval",
+      "desc": "Automated document indexing and semantic retrieval for enterprise data.",
+      "long": "Automates document indexing and semantic retrieval over enterprise data using LlamaIndex.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "LlamaIndex",
+        "ChromaDB",
+        "Python"
+      ],
+      "url": "https://github.com/mukku787709",
+      "more": true
+    },
+    {
+      "name": "Retail & YouTube Analytics",
+      "tag": "Analytics · Python & SQL",
+      "desc": "Dashboards and predictive models for retail and YouTube data.",
+      "long": "Dashboards and predictive models built with Python, SQL and BI tools.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "Python",
+        "SQL",
+        "Power BI",
+        "Pandas"
+      ],
+      "url": "https://github.com/mukku787709",
+      "more": true
+    }
+  ],
+  "talks": [],
+  "wallRepos": [],
+  "siteStack": [
+    {
+      "name": "Vanilla JS",
+      "via": "zero-build frontend"
+    },
+    {
+      "name": "Canvas 2D",
+      "via": "intro + contribution ink"
+    }
+  ]
+}

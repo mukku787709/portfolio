@@ -1,0 +1,51 @@
+from langgraph.graph import StateGraph, END
+from typing import TypedDict
+class AgentState(TypedDict):
+    question: str
+    context: list[str]
+    answer: str
+def retrieve(state: AgentState) -> AgentState:
+    docs = retriever.invoke(state["question"])
+    return {**state, "context": [d.page_content for d in docs]}
+def respond(state: AgentState) -> AgentState:
+    prompt = f"Answer using only this context:\n{state['context']}\n\nQ: {state['question']}"
+    return {**state, "answer": llm.invoke(prompt).content}
+graph = StateGraph(AgentState)
+graph.add_node("retrieve", retrieve)
+graph.add_node("respond", respond)
+graph.set_entry_point("retrieve")
+graph.add_edge("retrieve", "respond")
+graph.add_edge("respond", END)
+agent = graph.compile()
+from langchain_community.vectorstores import FAISS
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+def build_index(texts, embeddings):
+    splitter = RecursiveCharacterTextSplitter(chunk_size=800, chunk_overlap=100)
+    chunks = splitter.create_documents(texts)
+    return FAISS.from_documents(chunks, embeddings)
+def top_k(index, query, k=4):
+    return index.similarity_search(query, k=k)
+import tensorflow as tf
+from tensorflow.keras import layers
+def build_model(shape=(224, 224, 3)):
+    return tf.keras.Sequential([
+        layers.Input(shape=shape),
+        layers.Conv2D(32, 3, activation="relu"),
+        layers.MaxPooling2D(),
+        layers.Conv2D(64, 3, activation="relu"),
+        layers.MaxPooling2D(),
+        layers.Flatten(),
+        layers.Dropout(0.4),
+        layers.Dense(1, activation="sigmoid"),
+    ])
+import cv2
+cap = cv2.VideoCapture(0)
+face = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+while True:
+    ok, frame = cap.read()
+    gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+    for (x, y, w, h) in face.detectMultiScale(gray, 1.3, 5):
+        cv2.rectangle(frame, (x, y), (x + w, y + h), (0, 255, 0), 2)
+    cv2.imshow("emotion", frame)
+    if cv2.waitKey(1) == 27:
+        break
